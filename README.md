@@ -15,7 +15,25 @@ One Excel file (`product_report.xlsx`) with 4 sheets:
 | **Summary** | Total products, number of categories, average price, cheapest / most expensive / most reviewed product |
 | **Products** | Every product: category, name, price, star rating, number of reviews and a clickable link. Filter buttons on every column |
 | **By Category** | Products, average / lowest / highest price per category + bar chart |
-| **By Rating** | How many products have 1, 2, 3, 4 or 5 stars + bar chart |
+| **By Rating** | How many products have each star rating + bar chart |
+
+## Sample output
+
+**Summary sheet**
+
+![Summary sheet](<Product summry png.PNG>)
+
+**Products sheet**
+
+![Products sheet](<Product -product(png).PNG>)
+
+**Average price per category**
+
+![Average price per category](<product-by category(png).PNG>)
+
+**Products per star rating**
+
+![Products per rating](<product by Ratting(png).PNG>)
 
 ## Features
 
@@ -39,10 +57,6 @@ python product_scraper.py
 
 The report `product_report.xlsx` appears in the same folder.
 
-## Sample output
-
-*(Add screenshots of your real `product_report.xlsx` here: the Summary sheet and one chart.)*
-
 ## How it works (4 steps)
 
 1. **Collect:** visit every category page and read each product card
@@ -58,3 +72,4 @@ the CSS selectors in STEP 1 (the lines that find the product name, price, rating
 ## Note
 
 Only scrape websites that allow it. This demo uses a practice site made for that purpose.
+
